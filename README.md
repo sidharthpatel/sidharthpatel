@@ -1,16 +1,20 @@
-### Hi! Welcome to my GitHub 👋
-### I'm Siddharth! Pleased to meet you 🤝, but you can call me Zed 😄
+## Hi, I'm Siddharth (Zed) 👋
 
-- 👜 2022 graduate; Been employed with Freddie Mac since three years.
-- 🌱 I’m currently learning **Machine Learning** at Georgia Tech. I am always improving my portfolio using **React**.
-<!-- - :atom: I'm planning to dedicate my near future to learning. -->
-- ⚡ Fun fact: I dislike chocolate 🍫
-- 💬 Ask me about ... anything!
-- 📫 How to start a conversation with me: [LinkedIn](https://www.linkedin.com/in/sidharthpatel01/).
-  - _Please add a note expressing that you found me through GitHub._
-- 📙 Currently reading ... _Bhagavad Gita_ 🦊
+Data engineer at Freddie Mac in McLean, VA, building Snowflake, PySpark and AWS data pipelines and GraphQL APIs. I'm also finishing an M.S. in Computer Science (Machine Learning) at Georgia Tech (expected Aug 2027), and I enjoy full-stack work.
 
+### What I work with
 
-<!-- - 🔭 I’m currently working on Angular -->
-<!-- - 👯 I’m looking to collaborate on ... -->
-<!-- - 🤔 I’m looking for help with ... -->
+- **Data:** Snowflake, PySpark, AWS, Apache Airflow, Dremio, SQL, ETL
+- **Full-stack:** TypeScript, Angular, React, Node.js, MongoDB
+- **ML:** machine learning, computer vision, Kalman filtering
+
+### Featured projects
+
+- [Kalman Radar](https://github.com/sidharthpatel/adas-radar-tracker): interactive 3D multi-object tracking demo ([live demo](https://sidharthpatel.com/projects/kalman-radar/))
+- [Post it](https://github.com/sidharthpatel/post-it-frontend): full-stack MEAN app with an Angular frontend and a [Node/Express API](https://github.com/sidharthpatel/post-it-backend)
+- [Portfolio](https://github.com/sidharthpatel/portfolio): my personal site at [sidharthpatel.com](https://sidharthpatel.com/)
+
+### Connect
+
+- [LinkedIn](https://www.linkedin.com/in/sidharthpatel01/)
+- Outside of work: tennis, biking and reading
